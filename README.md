@@ -57,4 +57,4 @@ conda activate blade-geometry
 
 ## Note
 
-> The model's default unit is "mm" but still noted as "m". Users can enlarge the output models via SpaceClaim by using `Pull` tool. This is a tricky compromise with the `Sewing` function in OCC for smaller models appear to be easier to generate under current configurations.
+> OCC's `Sewing` function has difficulty stitching fine geometric details, so the geometry must be modeled in millimeters (mm). After modeling, uniformly scale the resulting geometry up by a factor of 1,000 before generating the mesh.
