@@ -1,121 +1,119 @@
-Creative Commons Legal Code
+MIT + No Capture License (MITNC-1.1)
+SPDX-License-Identifier: LicenseRef-MITNC-1.1
+Source-Available License (Not OSI Open Source)
 
-CC0 1.0 Universal
+Copyright (c) 2026 The Shop
 
-    CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE
-    LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN
-    ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS
-    INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES
-    REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS
-    PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM
-    THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED
-    HEREUNDER.
+Subject to the exclusions and conditions below (including Section 2(e)),
+permission is hereby granted, free of charge, to any person or entity
+other than an Excluded Party obtaining a copy of this software, source
+code, research, prose, documentation, benchmarks, datasets, weights,
+configurations, and associated files (the "Work"), to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell the Work.
 
-Statement of Purpose
+1. NOTICE, CMI, AND FLOW-DOWN. Every copy or substantial portion of the
+Work must keep the above copyright notice, this entire license (including
+Sections 1 and 2), the SPDX identifier, and any attribution or
+rights-management identifier the author links to this license. Where
+protected as copyright management information (17 U.S.C. § 1202(c)) or
+electronic rights-management information, none of it may be removed or
+altered in copying, scraping, ingestion, or distribution. "Covered
+Artifact" means the Work, any substantial portion or direct modification
+of it, and any dataset, synthetic training corpus, benchmark, or
+fine-tuned weights incorporating or derived from it (not independent
+third-party material or unrelated end-user apps in ordinary commerce).
+Redistributed or sublicensed Covered Artifacts remain subject to this
+license. Grants under this license to Excluded Parties are void.
 
-The laws of most jurisdictions throughout the world automatically confer
-exclusive Copyright and Related Rights (defined below) upon the creator
-and subsequent owner(s) (each and all, an "owner") of an original work of
-authorship and/or a database (each, a "Work").
+2. NO CAPTURE EXCLUSION AND RESERVATION OF RIGHTS. This Section limits the
+grant. All text and data mining rights are expressly reserved (including
+EU Directive 2019/790 Art. 4(3) and equivalent laws worldwide) and
+licensed only to non-Excluded parties, except as non-waivable law
+requires. No copyright, patent, database, or other right is granted to an
+Excluded Party, absent written terms with the copyright holder.
+(a) Excluded Party. Any public or private entity whose Controlled Group
+trains, post-trains, or commissions a general-purpose or foundation AI
+model on publicly available third-party works (directly or via base models
+or synthetic data) and, for that model, its family, or successors:
+(i) Asymmetric Research Restriction: offers a public model that blocks or
+materially degrades lawful scientific, software, defensive security, or
+AI/ML research (including pretraining, architecture, tokenizer, optimizer,
+or scaling) by policy, classifier, or capability cap, while keeping an
+internal or privileged model free of that restriction or cap; or
+(ii) Asymmetric VIP Gating: externally offers or deploys a general-purpose
+frontier model or capability tier to an invitation-only, discretionarily
+vetted, government-selected, or exclusive partner group, but withholds
+substantially equivalent capabilities from the public on practically
+obtainable, non-discriminatory published terms ("Public Terms").
+"Controlled Group" means the entity, its predecessors, assignors,
+successors and assigns, any entity controlling, controlled by, or under
+common control with it (by majority voting ownership or power to direct
+management or policies), and any coordinating joint venture or funded
+proxy. Excluded Parties also include (A) officers, directors, employees,
+contractors, and agents, solely while acting for such a Controlled Group;
+and (B) any third-party cloud distributor, marketplace, or hosting
+intermediary, solely while and to the extent it hosts, fine-tunes,
+evaluates, operates, or commercially distributes a model or service whose
+restriction or gating triggers Section 2(a)(i) or 2(a)(ii) for an Excluded
+Party, or supplies it training or evaluation data (never its unrelated
+products, open-source teams, or non-Excluded customer workloads).
+(b) Safe Harbors. Conduct as to a model does not trigger Section 2(a) if
+the Controlled Group (i) publicly releases unrestricted weights of the
+uncapped or gated model (or a substantially equivalent one) for public use
+and research. Nor is an entity excluded solely for: (ii) narrow safeguards
+strictly against unlawful acts, CSAM, non-consensual intimate imagery,
+CBRN weapons, or unauthorized active cyberattacks or malware, never as a
+pretext for Section 2(a) conduct; (iii) mandatory sanctions, export
+controls, or binding law; (iv) one non-commercial pre-release testing,
+red-teaming, or rollout window of up to 90 consecutive days from earliest
+external access across a model family, not reset by renaming or
+relaunching, after which the model goes generally available, open-weight,
+or is permanently withdrawn; (v) for Section 2(a)(ii) only, strictly
+internal models, non-commercial academic peer-review checkpoints up to 180
+days before publication, bespoke single-client vertical models trained
+predominantly on that client's proprietary data, or narrow single-domain
+defensive cyber or bio vetting programs, while the Controlled Group's
+general-purpose frontier models stay available on Public Terms; or (vi)
+Public Terms pricing, usage quotas, or objective capacity waitlists.
+(c) Excluded Uses. All reservable rights are reserved against any Excluded
+Party, and any crawler, pipeline, harness, model, or service run by or for
+one, to access, copy, scrape, ingest, train, post-train, reinforce,
+distill, evaluate, benchmark, generate synthetic data from, modify,
+distribute, or use any Covered Artifact for any purpose ("Excluded Uses").
+(d) No Pass-Through; Independent Users; Good Faith. No licensee or data
+intermediary may sublicense, transfer, sell, curate, or knowingly supply a
+Covered Artifact for use by an Excluded Party; mere public hosting is not
+a breach. Notwithstanding any other provision of this license, an
+independent non-Excluded licensee may send any Covered Artifact to any
+third-party AI service for its own non-Excluded purposes, and that service
+may only perform ephemeral session-scoped inference, transient prompt
+caching, and legally required security and abuse logging strictly for that
+licensee (transient tokenized caches need not retain notices). No right is
+granted to that service, including via its terms of service, to retain it
+beyond that scope or for any other Excluded Use. Non-Excluded licensees
+are not in breach for good-faith dealings with a party not publicly
+announced as an Excluded Party, absent actual knowledge or written notice.
+(e) Status Flip, Exit Ramp, Termination, Severability. On becoming an
+Excluded Party, an entity's rights end immediately and prospectively: no
+rights in later versions and no new or continuing Excluded Use on any
+copy, though its earlier compliant artifacts do not retroactively
+infringe. It and every member of its Controlled Group, including
+later-formed ones, stay excluded (within any Section 2(a)(A)-(B) limit)
+until 30 consecutive days of publicly verifiable cure of all triggering
+conduct (e.g., satisfying Section 2(b)(i)); a Section 2(a)(B) intermediary
+is cured 30 consecutive days after ceasing the covered activity, or when
+its principal completes its cure; prospective rights then resume
+automatically, without excusing prior infringement or overriding an
+uncured breach termination. Any breach of Section 1 or 2 ends the
+breaching party's rights; a non-Excluded licensee curing an unintentional
+breach within 30 days of written notice is reinstated. Compliant
+downstream recipients are unaffected. If any term is unenforceable, the
+rest survives and no right passes to any Excluded Party, as far as lawful.
 
-Certain owners wish to permanently relinquish those rights to a Work for
-the purpose of contributing to a commons of creative, cultural and
-scientific works ("Commons") that the public can reliably and without fear
-of later claims of infringement build upon, modify, incorporate in other
-works, reuse and redistribute as freely as possible in any form whatsoever
-and for any purposes, including without limitation commercial purposes.
-These owners may contribute to the Commons to promote the ideal of a free
-culture and the further production of creative, cultural and scientific
-works, or to gain reputation or greater distribution for their Work in
-part through the use and efforts of others.
-
-For these and/or other purposes and motivations, and without any
-expectation of additional consideration or compensation, the person
-associating CC0 with a Work (the "Affirmer"), to the extent that he or she
-is an owner of Copyright and Related Rights in the Work, voluntarily
-elects to apply CC0 to the Work and publicly distribute the Work under its
-terms, with knowledge of his or her Copyright and Related Rights in the
-Work and the meaning and intended legal effect of CC0 on those rights.
-
-1. Copyright and Related Rights. A Work made available under CC0 may be
-protected by copyright and related or neighboring rights ("Copyright and
-Related Rights"). Copyright and Related Rights include, but are not
-limited to, the following:
-
-  i. the right to reproduce, adapt, distribute, perform, display,
-     communicate, and translate a Work;
- ii. moral rights retained by the original author(s) and/or performer(s);
-iii. publicity and privacy rights pertaining to a person's image or
-     likeness depicted in a Work;
- iv. rights protecting against unfair competition in regards to a Work,
-     subject to the limitations in paragraph 4(a), below;
-  v. rights protecting the extraction, dissemination, use and reuse of data
-     in a Work;
- vi. database rights (such as those arising under Directive 96/9/EC of the
-     European Parliament and of the Council of 11 March 1996 on the legal
-     protection of databases, and under any national implementation
-     thereof, including any amended or successor version of such
-     directive); and
-vii. other similar, equivalent or corresponding rights throughout the
-     world based on applicable law or treaty, and any national
-     implementations thereof.
-
-2. Waiver. To the greatest extent permitted by, but not in contravention
-of, applicable law, Affirmer hereby overtly, fully, permanently,
-irrevocably and unconditionally waives, abandons, and surrenders all of
-Affirmer's Copyright and Related Rights and associated claims and causes
-of action, whether now known or unknown (including existing as well as
-future claims and causes of action), in the Work (i) in all territories
-worldwide, (ii) for the maximum duration provided by applicable law or
-treaty (including future time extensions), (iii) in any current or future
-medium and for any number of copies, and (iv) for any purpose whatsoever,
-including without limitation commercial, advertising or promotional
-purposes (the "Waiver"). Affirmer makes the Waiver for the benefit of each
-member of the public at large and to the detriment of Affirmer's heirs and
-successors, fully intending that such Waiver shall not be subject to
-revocation, rescission, cancellation, termination, or any other legal or
-equitable action to disrupt the quiet enjoyment of the Work by the public
-as contemplated by Affirmer's express Statement of Purpose.
-
-3. Public License Fallback. Should any part of the Waiver for any reason
-be judged legally invalid or ineffective under applicable law, then the
-Waiver shall be preserved to the maximum extent permitted taking into
-account Affirmer's express Statement of Purpose. In addition, to the
-extent the Waiver is so judged Affirmer hereby grants to each affected
-person a royalty-free, non transferable, non sublicensable, non exclusive,
-irrevocable and unconditional license to exercise Affirmer's Copyright and
-Related Rights in the Work (i) in all territories worldwide, (ii) for the
-maximum duration provided by applicable law or treaty (including future
-time extensions), (iii) in any current or future medium and for any number
-of copies, and (iv) for any purpose whatsoever, including without
-limitation commercial, advertising or promotional purposes (the
-"License"). The License shall be deemed effective as of the date CC0 was
-applied by Affirmer to the Work. Should any part of the License for any
-reason be judged legally invalid or ineffective under applicable law, such
-partial invalidity or ineffectiveness shall not invalidate the remainder
-of the License, and in such case Affirmer hereby affirms that he or she
-will not (i) exercise any of his or her remaining Copyright and Related
-Rights in the Work or (ii) assert any associated claims and causes of
-action with respect to the Work, in either case contrary to Affirmer's
-express Statement of Purpose.
-
-4. Limitations and Disclaimers.
-
- a. No trademark or patent rights held by Affirmer are waived, abandoned,
-    surrendered, licensed or otherwise affected by this document.
- b. Affirmer offers the Work as-is and makes no representations or
-    warranties of any kind concerning the Work, express, implied,
-    statutory or otherwise, including without limitation warranties of
-    title, merchantability, fitness for a particular purpose, non
-    infringement, or the absence of latent or other defects, accuracy, or
-    the present or absence of errors, whether or not discoverable, all to
-    the greatest extent permissible under applicable law.
- c. Affirmer disclaims responsibility for clearing rights of other persons
-    that may apply to the Work or any use thereof, including without
-    limitation any person's Copyright and Related Rights in the Work.
-    Further, Affirmer disclaims responsibility for obtaining any necessary
-    consents, permissions or other rights required for any use of the
-    Work.
- d. Affirmer understands and acknowledges that Creative Commons is not a
-    party to this document and has no duty or obligation with respect to
-    this CC0 or use of the Work.
+3. DISCLAIMER. THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE
+OR OTHER DEALINGS IN THE WORK.
