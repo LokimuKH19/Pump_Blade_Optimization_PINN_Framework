@@ -1,0 +1,11 @@
+numpy>=1.26,<3
+scipy>=1.12,<2
+matplotlib>=3.8,<4
+pandas>=2.1,<4
+psutil>=5.9
+Pillow>=10
+reportlab>=4
+h5py>=3.10
+gmsh>=4.12,<5
+torch>=2.5,<3
+pyvista>=0.43,<0.49

@@ -1,0 +1,1429 @@
+{
+  "trials": [
+    {
+      "variant": "A",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "A",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          683,
+          684,
+          685,
+          685,
+          685,
+          685,
+          685,
+          685
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "B",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "B",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          700,
+          699,
+          698,
+          698,
+          698,
+          698,
+          698,
+          698
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "AB",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "AB",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          480,
+          479,
+          479,
+          479,
+          479,
+          479,
+          479,
+          479
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "A",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "A",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          683,
+          684,
+          685,
+          685,
+          685,
+          685,
+          685,
+          685
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "B",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "B",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          700,
+          699,
+          698,
+          698,
+          698,
+          698,
+          698,
+          698
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "AB",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "AB",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          480,
+          479,
+          479,
+          479,
+          479,
+          479,
+          479,
+          479
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "A",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "A",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          683,
+          684,
+          685,
+          685,
+          685,
+          685,
+          685,
+          685
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "B",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "B",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          700,
+          699,
+          698,
+          698,
+          698,
+          698,
+          698,
+          698
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "AB",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "AB",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          480,
+          479,
+          479,
+          479,
+          479,
+          479,
+          479,
+          479
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "A",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "A",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          683,
+          684,
+          685,
+          685,
+          685,
+          685,
+          685,
+          685
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "B",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "B",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          700,
+          699,
+          698,
+          698,
+          698,
+          698,
+          698,
+          698
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "AB",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "AB",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          480,
+          479,
+          479,
+          479,
+          479,
+          479,
+          479,
+          479
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "A",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "A",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          683,
+          684,
+          685,
+          685,
+          685,
+          685,
+          685,
+          685
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "B",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "B",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          700,
+          699,
+          698,
+          698,
+          698,
+          698,
+          698,
+          698
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "AB",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "AB",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          480,
+          479,
+          479,
+          479,
+          479,
+          479,
+          479,
+          479
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "A",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "A",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          683,
+          684,
+          685,
+          685,
+          685,
+          685,
+          685,
+          685
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "B",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "B",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          700,
+          699,
+          698,
+          698,
+          698,
+          698,
+          698,
+          698
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "A",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "A",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          683,
+          684,
+          685,
+          685,
+          685,
+          685,
+          685,
+          685
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "B",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "B",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          700,
+          699,
+          698,
+          698,
+          698,
+          698,
+          698,
+          698
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "A",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "A",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          683,
+          684,
+          685,
+          685,
+          685,
+          685,
+          685,
+          685
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "B",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "B",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          700,
+          699,
+          698,
+          698,
+          698,
+          698,
+          698,
+          698
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "A",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "A",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          683,
+          684,
+          685,
+          685,
+          685,
+          685,
+          685,
+          685
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "B",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "B",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          700,
+          699,
+          698,
+          698,
+          698,
+          698,
+          698,
+          698
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "A",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "A",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          683,
+          684,
+          685,
+          685,
+          685,
+          685,
+          685,
+          685
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    },
+    {
+      "variant": "B",
+      "trainer_parameters": {
+        "modes": 10,
+        "high_modes": 2,
+        "width": 56,
+        "depth": 8,
+        "lr": 0.001,
+        "physics_weight": 0.01,
+        "batch_size": 1,
+        "slice_batch_size": 8,
+        "cuda_memory_fraction": 0.82,
+        "weight_decay": 0.0,
+        "gradient_clip_norm": 1.0,
+        "input_parameter_transform": "log_re",
+        "energy_flux_covariance_output": true,
+        "pressure_moment_loss_weight": 1.0,
+        "field_loss_normalization": "p95_amplitude",
+        "auto_cuda_batching": true,
+        "use_activation_checkpointing": true
+      },
+      "training": {
+        "early_stopping_patience": 0,
+        "min_epochs": 1500,
+        "lr_schedule": "cosine",
+        "min_lr": 1e-06,
+        "lr_decay_epochs": 1500,
+        "precision": "tf32",
+        "epochs": 1500,
+        "eval_interval": 25,
+        "checkpoint_interval": 25
+      },
+      "architecture": {
+        "schema": "rcm_local_operator_v1",
+        "variant": "B",
+        "mid_modes": 2,
+        "rho_small": 1,
+        "rho_large": 2,
+        "dilations": [
+          1,
+          2
+        ],
+        "local_hidden_channels": [
+          700,
+          699,
+          698,
+          698,
+          698,
+          698,
+          698,
+          698
+        ],
+        "local_mixer_depth": 3,
+        "local_gain_init": -1.0,
+        "local_activation_checkpointing": true
+      }
+    }
+  ]
+}

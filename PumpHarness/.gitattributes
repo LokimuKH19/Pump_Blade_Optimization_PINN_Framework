@@ -1,0 +1,7 @@
+*.pt binary
+*.npy binary
+*.npz binary
+*.bin binary
+*.cmd text eol=crlf
+*.json text eol=lf
+*.py text eol=lf

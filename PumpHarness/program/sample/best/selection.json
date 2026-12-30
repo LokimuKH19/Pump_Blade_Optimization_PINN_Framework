@@ -1,0 +1,21 @@
+{
+  "internal_validation_case_ids": [
+    "TR17",
+    "TR18",
+    "TR19",
+    "TR20"
+  ],
+  "selected_epoch": 900,
+  "selection_key": [
+    4,
+    8,
+    1.0,
+    1.0,
+    0.8333333333333334,
+    1.0,
+    -2.9673443961117183
+  ],
+  "seed": 42,
+  "real_parameter_equivalent": 13510913,
+  "trial_id": "f41cd5fd2e495537"
+}

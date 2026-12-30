@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>主泵监视器</title><style>
+body{background:#f1f5f6;margin:auto;max-width:1120px;padding:3vw;font:15px/1.65 system-ui;color:#183842}header,section,article{background:white;border:1px solid #d8e5e6;border-radius:14px;padding:18px 24px;margin:14px 0}h1,h2,h3{margin:0}h1{font-size:26px}h2{font-size:19px}h3{font-size:16px}a{float:right;color:#007674}small{color:#53717b}pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:260px;overflow:auto;background:#f3f8fa;padding:14px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:8px;text-align:left;border-bottom:1px solid #dae6e8}section,article{overflow:auto}canvas{width:100%;height:135px}summary{cursor:pointer;color:#086a75}</style>
+<header><a href="http://127.0.0.1:8867/">设计工作台 ↗</a><h1>主泵监视器</h1><span id="live">正在读取</span></header>
+<section><h2>神经算子 · 内部验证</h2><small>16 例训练，4 例验证。每列为排序一致率 / MAPE。H 和 η 以原生 CFD 为准，U* 以共用网格为准。</small><div id="best"></div></section>
+<h2>近期任务与收敛记录</h2><div id="jobs"></div>
+<script>
+const by=id=>document.getElementById(id),add=(p,k,t)=>{let e=document.createElement(k);p.append(e);if(t!=null)e.textContent=t;return e}
+function table(p,rows){let t=add(p,'table');rows.forEach((r,i)=>{let tr=add(t,'tr');r.forEach(x=>add(tr,i?'td':'th',x))})}
+const fmt=(x,s=1)=>Number.isFinite(x)?(x*s).toFixed(2)+'%':'—',pair=(x,y)=>fmt(x,100)+' / '+fmt(y)
+function plot(p,a,keys){
+ let colors=['#007e82','#bd5d17','#4a59aa'];keys.forEach((k,i)=>{let l=a.map(r=>r[i+1]).filter(Number.isFinite);if(!l.length)return
+ let min=Math.min(...l),max=Math.max(...l),col=colors[i];add(p,'small',k+'　'+l.at(-1).toPrecision(5)+'　').style.color=col
+ let c=add(p,'canvas');c.width=950;c.height=135;let g=c.getContext('2d');g.strokeStyle=col;g.lineWidth=2;g.beginPath();l.forEach((v,j)=>g.lineTo(10+930*j/Math.max(1,l.length-1),120-105*(v-min)/(max-min||1)));g.stroke()})
+}
+async function refresh(){
+ try{let r=await fetch('/api/state'),s=await r.json(),v=s.active
+ by('live').textContent=v.stamp+'　完成 '+v.done+' / '+v.budget+'　可用内存 '+(v.ram/1024).toFixed(1)+' GiB · 每 3 秒刷新'
+ by('best').replaceChildren();table(by('best'),[['模型','扬程 H','整转子效率 η','特征流速 U*'],...s.models.map(m=>[m.name,...m.rank.map((x,i)=>pair(x,m.mape[i]))])])
+ let open=new Set([...document.querySelectorAll('details[open]')].map(e=>e.id));by('jobs').replaceChildren()
+ if(!s.jobs.length)add(by('jobs'),'article','暂无任务。在设计工作台提交工作流后，此处显示步骤、监测量与日志。')
+ for(let j of s.jobs){let p=add(by('jobs'),'article');add(p,'h3',j.id+' · '+j.status+' · '+j.step);add(p,'div',j.detail)
+ if(j.validation.length){table(p,[['训练轮次','H','η','U*'],...j.validation.slice(-6).map(([e,...v])=>[e,...[0,2,4].map(i=>pair(v[i],v[i+1]))])]);plot(p,j.validation.map(r=>[r[0],r[2],r[4],r[6]]),['H MAPE %','η MAPE %','U* MAPE %'])}
+ for(let l of j.cfd){add(p,'small','CFD · '+l.length+' 个监测点　');plot(p,l,['H / m','η','T / N·m'])}
+ let d=add(p,'details');d.id=j.id;d.open=open.has(d.id);add(d,'summary','执行记录与近期日志');add(d,'pre',j.steps.map(a=>a.ts+' '+a.kind+' '+a.body.slice(0,220)).join('\n')+'\n'+j.log)}
+ }catch(e){by('live').textContent='连接中断，正在重新读取 '+e}
+ setTimeout(refresh,3000)
+}refresh()</script></html>

@@ -1,0 +1,39 @@
+{
+  "protocol_sha256": "ee5a5796af196d02f172d25ef1dfbd4a8a31e83d2a08ca98fed10ec9a8d7afd8",
+  "selection_policy_sha256": "aabc845253137cc6849c6de8b35e58e614a8f0302d2434c8ade99b94b820c2e5",
+  "sampling_policy": {
+    "version": "bounded_interpolation_5pct_v2",
+    "authority": "User explicitly requires in-range mesh samples on 2026-10-30",
+    "cfd_verification_protocol_sha256": "ee5a5796af196d02f172d25ef1dfbd4a8a31e83d2a08ca98fed10ec9a8d7afd8",
+    "minimum_completed_levels": 5,
+    "minimum_cells": 183749,
+    "maximum_cells": 710191,
+    "maximum_size_bounds_m": [
+      0.001923076923076923,
+      0.00325
+    ],
+    "interpolation_reference_grids": [
+      "refined_04",
+      "fine"
+    ],
+    "interpolated_maximum_size_m": 0.002080125735844609,
+    "automatic_extrapolation": false,
+    "effective_h_ratio_role": "GCI diagnostic only",
+    "require_distinct_spacing": false,
+    "relative_tolerance": 0.05
+  },
+  "reference_case": "TR17",
+  "reference_grid": "refined_04",
+  "reference_cells": 475163,
+  "reference_mesh_sha256": "9e44dbe38fe932dc9c4bd0c47b0170227d149eedcf3a2dbc4c91ca17401e22db",
+  "maximum_size_m": 0.00225,
+  "minimum_size_m": 0.000225,
+  "curvature_points": 16,
+  "algorithm_3d": 1,
+  "optimization": "Netgen",
+  "boundary_layer": "none",
+  "cfd_minimum_iterations": 9000,
+  "cfd_confirmation_iterations": 500,
+  "relative_tolerance": 0.05,
+  "interpretation": "Same mesh-generation settings for all geometries; actual cell count varies with geometry"
+}

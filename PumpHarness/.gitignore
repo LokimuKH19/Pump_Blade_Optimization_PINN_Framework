@@ -1,0 +1,16 @@
+program/work/
+**/__pycache__/
+*.pyc
+*.log
+*.part
+.venv/
+**/runtimes.json
+**/runtime/
+**/cache/
+*.gguf
+**/training/control/
+**/training/hydraulic_truth/
+*.flag
+
+program/sample/best/best_checkpoint.pt
+program/*.zip

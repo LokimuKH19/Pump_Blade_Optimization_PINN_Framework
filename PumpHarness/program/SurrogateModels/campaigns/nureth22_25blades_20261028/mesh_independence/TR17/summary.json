@@ -1,0 +1,312 @@
+{
+  "selection": {
+    "schema_version": "engineering_mesh_selection_5pct_v1",
+    "state": "selected",
+    "tolerance_rel": 0.05,
+    "minimum_levels": 5,
+    "minimum_effective_h_ratio": 1.1,
+    "minimum_mature_iterations": 9000,
+    "minimum_confirmation_iterations": 500,
+    "require_distinct_spacing": false,
+    "selected_grid": "refined_04",
+    "selected_mesh_size_m": 0.00225,
+    "adjacent_comparisons": [
+      {
+        "coarser": "coarse",
+        "finer": "medium",
+        "effective_h_ratio": 1.2524498302026768,
+        "spacing_pass": true,
+        "differences_rel": {
+          "head_m": 0.04393912197248902,
+          "eta_h": 0.03567121429863163,
+          "torque_drive_nm": 0.007423222463491927,
+          "p_shaft_w": 0.007423222463491983
+        },
+        "metrics_pass": true,
+        "passes": true
+      },
+      {
+        "coarser": "medium",
+        "finer": "refined_04",
+        "effective_h_ratio": 1.0959200494388668,
+        "spacing_pass": false,
+        "differences_rel": {
+          "head_m": 0.05044160229311199,
+          "eta_h": 0.04425126420743802,
+          "torque_drive_nm": 0.005623293566184395,
+          "p_shaft_w": 0.0056232935661843534
+        },
+        "metrics_pass": false,
+        "passes": false
+      },
+      {
+        "coarser": "refined_04",
+        "finer": "refined_05",
+        "effective_h_ratio": 1.07928048546116,
+        "spacing_pass": false,
+        "differences_rel": {
+          "head_m": 0.011838821163589258,
+          "eta_h": 0.01302580174841391,
+          "torque_drive_nm": 0.0012426400148475584,
+          "p_shaft_w": 0.0012426400148476003
+        },
+        "metrics_pass": true,
+        "passes": false
+      },
+      {
+        "coarser": "refined_05",
+        "finer": "fine",
+        "effective_h_ratio": 1.0593590756900533,
+        "spacing_pass": false,
+        "differences_rel": {
+          "head_m": 0.0229684925567956,
+          "eta_h": 0.027432421605302435,
+          "torque_drive_nm": 0.004321797850896739,
+          "p_shaft_w": 0.00432179785089671
+        },
+        "metrics_pass": true,
+        "passes": false
+      }
+    ],
+    "candidate_evaluations": [
+      {
+        "candidate": "coarse",
+        "consecutive_refinement_pairs": 4,
+        "representative_refinement_pairs": 4,
+        "distinctly_spaced_refinement_pairs": null,
+        "tail_adjacent_pairs_pass": false,
+        "candidate_to_finer_pass": true,
+        "candidate_to_finer_comparisons": [
+          {
+            "finer": "medium",
+            "differences_rel": {
+              "head_m": 0.04393912197248902,
+              "eta_h": 0.03567121429863163,
+              "torque_drive_nm": 0.007423222463491927,
+              "p_shaft_w": 0.007423222463491983
+            }
+          },
+          {
+            "finer": "refined_04",
+            "differences_rel": {
+              "head_m": 0.008718840036267798,
+              "eta_h": 0.010158546237335276,
+              "torque_drive_nm": 0.0017581859381882222,
+              "p_shaft_w": 0.0017581859381883202
+            }
+          },
+          {
+            "finer": "refined_05",
+            "differences_rel": {
+              "head_m": 0.02045444041191374,
+              "eta_h": 0.023052024776409562,
+              "torque_drive_nm": 0.0030030107452361154,
+              "p_shaft_w": 0.003003010745236256
+            }
+          },
+          {
+            "finer": "fine",
+            "differences_rel": {
+              "head_m": 0.0020442444825274006,
+              "eta_h": 0.0037480239663705292,
+              "torque_drive_nm": 0.0013317655110456049,
+              "p_shaft_w": 0.001331765511045436
+            }
+          }
+        ],
+        "passes": false
+      },
+      {
+        "candidate": "medium",
+        "consecutive_refinement_pairs": 3,
+        "representative_refinement_pairs": 3,
+        "distinctly_spaced_refinement_pairs": null,
+        "tail_adjacent_pairs_pass": false,
+        "candidate_to_finer_pass": false,
+        "candidate_to_finer_comparisons": [
+          {
+            "finer": "refined_04",
+            "differences_rel": {
+              "head_m": 0.05044160229311199,
+              "eta_h": 0.04425126420743802,
+              "torque_drive_nm": 0.005623293566184395,
+              "p_shaft_w": 0.0056232935661843534
+            }
+          },
+          {
+            "finer": "refined_05",
+            "differences_rel": {
+              "head_m": 0.0616832543479482,
+              "eta_h": 0.05670065776116916,
+              "torque_drive_nm": 0.0043876412809374125,
+              "p_shaft_w": 0.004387641280937328
+            }
+          },
+          {
+            "finer": "fine",
+            "differences_rel": {
+              "head_m": 0.04013153315952238,
+              "eta_h": 0.030823672504869077,
+              "torque_drive_nm": 0.00869047663317569,
+              "p_shaft_w": 0.008690476633175577
+            }
+          }
+        ],
+        "passes": false
+      },
+      {
+        "candidate": "refined_04",
+        "consecutive_refinement_pairs": 2,
+        "representative_refinement_pairs": 2,
+        "distinctly_spaced_refinement_pairs": null,
+        "tail_adjacent_pairs_pass": true,
+        "candidate_to_finer_pass": true,
+        "candidate_to_finer_comparisons": [
+          {
+            "finer": "refined_05",
+            "differences_rel": {
+              "head_m": 0.011838821163589258,
+              "eta_h": 0.01302580174841391,
+              "torque_drive_nm": 0.0012426400148475584,
+              "p_shaft_w": 0.0012426400148476003
+            }
+          },
+          {
+            "finer": "fine",
+            "differences_rel": {
+              "head_m": 0.010857751517429208,
+              "eta_h": 0.014049290571578948,
+              "torque_drive_nm": 0.0030845282749947874,
+              "p_shaft_w": 0.0030845282749947162
+            }
+          }
+        ],
+        "passes": true
+      }
+    ],
+    "issues": [],
+    "metric_order": [
+      "head_m",
+      "eta_h",
+      "torque_drive_nm",
+      "p_shaft_w"
+    ],
+    "residuals_are_diagnostic": true,
+    "selection_levels": [
+      "coarse",
+      "medium",
+      "refined_04",
+      "refined_05",
+      "fine"
+    ],
+    "excluded_close_levels": [],
+    "selection_rule": "coarsest verified stable tail with two subsequent completed grids and <=5% candidate/all-finer differences",
+    "engineering_selection_mode": "completed_grid_interpolation_5pct_v1",
+    "effective_h_spacing_role": "GCI_diagnostic_only",
+    "level_order": [
+      "coarse",
+      "medium",
+      "refined_04",
+      "refined_05",
+      "fine"
+    ],
+    "verification_issues": {},
+    "acceptance_protocol_sha256": "ee5a5796af196d02f172d25ef1dfbd4a8a31e83d2a08ca98fed10ec9a8d7afd8",
+    "gci_diagnostic": {
+      "selection_gate": false,
+      "metrics": {
+        "head_m": {
+          "qualified": false,
+          "convergence": "nonmonotonic_or_constant",
+          "qualification": "effective_h_ratios_below_GCI_diagnostic_minimum"
+        },
+        "eta_h": {
+          "qualified": false,
+          "convergence": "nonmonotonic_or_constant",
+          "qualification": "effective_h_ratios_below_GCI_diagnostic_minimum"
+        },
+        "torque_drive_nm": {
+          "qualified": false,
+          "convergence": "nonmonotonic_or_constant",
+          "qualification": "effective_h_ratios_below_GCI_diagnostic_minimum"
+        },
+        "p_shaft_w": {
+          "qualified": false,
+          "convergence": "nonmonotonic_or_constant",
+          "qualification": "effective_h_ratios_below_GCI_diagnostic_minimum"
+        }
+      },
+      "effective_h_ratios": [
+        1.07928048546116,
+        1.0593590756900533
+      ],
+      "minimum_effective_h_ratio": 1.1,
+      "spacing_pass": false
+    },
+    "representative_effective_h_ratios": [
+      1.2524498302026768,
+      1.0959200494388668,
+      1.07928048546116,
+      1.0593590756900533
+    ],
+    "selected_cells": 475163,
+    "selected_effective_h_m": 0.001290913047897276,
+    "reference_finest_grid": "fine",
+    "reference_finest_cells": 710191
+  },
+  "selected_mesh_size_m": 0.00225,
+  "protocol_sha256": "ee5a5796af196d02f172d25ef1dfbd4a8a31e83d2a08ca98fed10ec9a8d7afd8",
+  "criterion": "Five in-range confirmed grids; all hydraulic comparisons retain 5 percent; spacing is diagnostic",
+  "levels": {
+    "medium": {
+      "name": "medium",
+      "cells": 360999,
+      "metrics": {
+        "head_m": 0.1630291671338179,
+        "eta_h": 0.7852968528417696,
+        "torque_drive_nm": -6.07566907119,
+        "p_shaft_w": 133.6109412378526
+      }
+    },
+    "coarse": {
+      "name": "coarse",
+      "cells": 183749,
+      "metrics": {
+        "head_m": 0.17019252559358403,
+        "eta_h": 0.8133093451675294,
+        "torque_drive_nm": -6.120770114320001,
+        "p_shaft_w": 134.60276497821772
+      }
+    },
+    "fine": {
+      "name": "fine",
+      "cells": 710191,
+      "metrics": {
+        "head_m": 0.16984532023481091,
+        "eta_h": 0.8102724247004629,
+        "torque_drive_nm": -6.12893241513,
+        "p_shaft_w": 134.7822633480453
+      }
+    },
+    "refined_04": {
+      "name": "refined_04",
+      "cells": 475163,
+      "metrics": {
+        "head_m": 0.17168945851831868,
+        "eta_h": 0.8216561774372175,
+        "torque_drive_nm": -6.1100275498,
+        "p_shaft_w": 134.36652364578046
+      }
+    },
+    "refined_05": {
+      "name": "refined_05",
+      "cells": 597373,
+      "metrics": {
+        "head_m": 0.17374641120843073,
+        "eta_h": 0.8325001594699967,
+        "torque_drive_nm": -6.10244440819,
+        "p_shaft_w": 134.1997616519687
+      }
+    }
+  }
+}

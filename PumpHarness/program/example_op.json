@@ -1,0 +1,9 @@
+{
+  "rpm": 210,
+  "outlet_flow_m3_s": 0.00616069352112676,
+  "rho": 10650,
+  "mu": 0.0016,
+  "gravity": 9.8,
+  "cad_scale": 1000,
+  "max_iterations": 8000
+}

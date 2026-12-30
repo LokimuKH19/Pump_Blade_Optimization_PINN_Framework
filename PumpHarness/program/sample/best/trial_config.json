@@ -1,0 +1,26 @@
+{
+  "trainer_parameters": {
+    "modes": 10,
+    "high_modes": 20,
+    "width": 24,
+    "depth": 6,
+    "lr": 0.001,
+    "physics_weight": 0.01,
+    "batch_size": 1,
+    "slice_batch_size": 16,
+    "cuda_memory_fraction": 0.75,
+    "weight_decay": 0.0,
+    "gradient_clip_norm": 1.0,
+    "input_parameter_transform": "log_re",
+    "energy_flux_covariance_output": true,
+    "pressure_moment_loss_weight": 1.0,
+    "field_loss_normalization": "p95_amplitude"
+  },
+  "training": {
+    "early_stopping_patience": 300,
+    "min_epochs": 600,
+    "lr_schedule": "cosine",
+    "min_lr": 1e-06,
+    "precision": "tf32"
+  }
+}

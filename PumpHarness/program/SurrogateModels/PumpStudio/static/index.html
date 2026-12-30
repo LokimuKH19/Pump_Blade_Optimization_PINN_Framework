@@ -1,0 +1,57 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>主泵设计工作台</title><link rel="stylesheet" href="/style.css"></head><body>
+<header><div class="bar"><div class="logo"><svg viewBox="-25 -25 50 50"><g fill="currentColor"><path id="vane" d="M-2 -6Q-17 -10 -11 -20Q4 -25 5 -7Z"/><use href="#vane" transform="rotate(90)"/><use href="#vane" transform="rotate(180)"/><use href="#vane" transform="rotate(270)"/><circle r="4"/></g></svg>主泵设计工作台</div>
+<nav><button data-pane="view" class="on">流场与设计</button><button data-pane="work">工作流</button><button data-pane="data">模型与数据</button><button data-pane="chat">对话与记忆</button></nav>
+<a href="http://127.0.0.1:8865/training" target="_blank" id="live">训练监控 ↗</a></div></header>
+<main><div class="strip"><span id="project">LFR &nbsp; / &nbsp; 六叶片轴流主泵</span><span id="status"></span></div>
+<section id="view" class="pane">
+<div class="columns"><div class="leftPlot"><div class="card scene">
+<div class="row"><div><div class="tag">旋转参考系 &nbsp; / &nbsp; 稳态</div><h2 id="title">三维流场</h2></div><select id="scene" aria-label="查看记录"></select></div>
+<div class="tools"><select id="channel" aria-label="场量"><option value="4">相对速度 |W|</option><option value="5">绝对速度 |V|</option><option value="3">静压</option><option value="2">轴向速度</option><option value="1">周向速度</option><option value="0">径向速度</option></select><select id="section" aria-label="显示类型"><option value="r">展向截面</option><option value="z">轴向截面</option><option value="cloud">三维云图</option><option value="off">仅叶片</option></select><label><input type="checkbox" checked id="particles">粒子</label><label><input type="checkbox" id="full">整环</label><button id="reset">复位</button></div>
+<div class="canvas"><canvas id="flow" aria-label="可旋转主泵三维流场"></canvas><div class="legend"><div id="unit"></div><div class="gradient"></div><div class="range"><span id="low"></span><span id="high"></span></div></div><div id="axes">拖动旋转 · 滚轮缩放</div></div>
+<div class="tools bottom"><span id="position">span</span><input type="range" min="0" max="100" value="40" id="slice"><button id="s40">0.4</button><button id="s60">0.6</button><button id="play">暂停粒子</button><select id="speed" aria-label="时间倍率"><option value="0.05">0.05×</option><option value="0.15">0.15×</option><option value="0.5">0.5×</option></select></div>
+<div class="tracebar"><span id="drawn"></span><span id="trace"></span></div><div class="desc" id="description"></div></div>
+<div id="metrics"></div>
+<div class="card panel" id="editor">
+ <div class="row"><h2>叶片型线</h2><span class="tag" id="bladeState">读取几何</span></div>
+ <div class="profiles">
+  <div class="bladeBox"><canvas id="preview" aria-label="实时叶片几何"></canvas><button id="homeBlade">复位</button><small>拖动旋转 · 滚轮缩放</small></div>
+  <div class="profile"><div class="row"><b>展向截面</b><span id="radius"></span></div>
+  <div id="spanTabs"></div><svg id="sectionLine" viewBox="0 0 360 145" aria-label="截面展开型线"></svg>
+  <div id="spanLabel"></div></div>
+ </div>
+ <div id="param"></div>
+ <div class="checks"><div><b id="checkTitle">叶型预检</b><div id="checkReport" role="status"></div><span id="solidReport"></span></div>
+ <div><button id="solidVerify" disabled>校验 CAD 实体</button><button id="restoreBlade" hidden>恢复上次有效型线</button></div></div><div class="row"><span id="cadNote"></span><a id="designJSON">导出编辑中型线 ↓</a></div>
+</div></div>
+<div class="card panel" id="settings"><h2>模型与工况</h2><label>部署模型<select id="model"></select></label><div class="note" id="scope"></div>
+<div id="shape"><button id="editBlade" class="wide">编辑展向型线 · 查看三维叶片 ↓</button><div class="pair"><label>基准叶型<select id="anchor"></select></label><label>混合叶型<select id="second"></select></label></div>
+<label>混合比例 <output id="ratioLabel">0%</output><input type="range" id="ratio" value="0" min="0" max="100"></label>
+<details><summary>编辑五层型线参数</summary><div id="layers"></div><p>h、t 单位为 mm。固定 6 片、端点及流道尺寸。求解前校验逐项范围、曲面相交和轴向间隙。</p></details>
+<label>或使用已保存设计<select id="saved"><option value="">当前编辑的型线</option></select></label></div>
+<label id="op" hidden>稳态工况<select id="point"></select></label>
+<label id="compute">推理设备<select id="device"><option value="cpu">CPU</option><option value="cuda">CUDA GPU</option></select></label>
+<button class="primary wide" id="predict">部署并计算流场</button>
+<div id="timing"></div><div id="syncState"></div>
+<div id="opti"><details><summary>双目标优化 · η ↑　U* ↓</summary><label>优化方法<select id="optimizer"><option>NSGA-II</option><option>LHS</option><option>加权和</option></select></label><div class="pair"><label>种群<input type="number" value="16" min="4" max="64" id="pop"></label><label>代数<input type="number" value="5" min="1" max="60" id="gens"></label></div><label>最低扬程 / m<input id="minHead" type="number" value="0.14" step=".005"></label><p>提高整转子效率，降低特征流速。扬程只作下限约束。神经算子将逐个推理候选，耗时随种群与代数增加。</p><button id="optimize" class="wide">按当前模型优化</button></details></div>
+<div id="progress"></div></div></div>
+<div class="card panel" id="front" hidden></div><div class="card caption"><div class="row"><h2>水力特性</h2><a id="download">导出当前型线 ↓</a></div><div id="current"></div><div id="curve"></div><p>标量色条取流体点 P1–P99。速度分量与 |V| 取绝对速度，|W| 取转子相对速度。粒子以转子相对速度沿稳态场推进，用于查看流向和滞留区域。稳态迹线仅描述该场中的无惯性示踪粒子。</p></div></section>
+<section class="pane" id="work" hidden><div class="columns"><div><div class="card panel"><div class="row"><h2>流程编排</h2><select id="template"></select></div><p>点击添加模块，拖动改变顺序。引擎按先后依赖检查，计算密集型任务等待训练资源释放。</p><div id="palette"></div><div id="blocks"></div><div class="row"><button id="clear">清空</button><button class="primary" id="submit">提交当前流程</button></div></div>
+<div class="card panel"><div class="row"><h2>任务队列与回执</h2><button id="inspection">检查运行状态</button></div><div id="jobs"></div></div></div>
+<div><div class="card panel"><h2>训练配置</h2><label>叶型分支<select id="method"><option value="KRR">高斯核岭回归 · CPU</option><option value="RBF">RBF · CPU</option><option>HFB-CFNO</option><option value="RCM-A">RCM-A · 空洞卷积</option><option value="RCM-B">RCM-B · 盒均值差</option><option value="RCM-AB">RCM-AB · 混合</option></select></label><p>固定 210 rpm、6.160694 L/s。TR01–16 训练，TR17–20 内部验证。五个终测样本保持隔离。</p>
+<div class="pair"><label>神经算子轮数<input type="number" step="25" id="epochs" value="1500"></label><label>随机种子<input id="seed" type="number" value="42"></label></div>
+<label>新叶片工况数据库<select id="source"><option value="similar">相似换算 · 等流量系数</option><option value="fluent">Fluent 实算 · 210 rpm</option></select></label>
+<label id="speedsBox">转速 / rpm<input id="speeds" value="180,190,200,210,220,230,240"></label><label id="flowsBox" hidden>出口流量 / L/s<input id="flows" value="5.2,5.5,5.8,6.0,6.16,6.4,6.7"></label>
+<label>工况模型<select id="curveMethod"><option>PCHIP</option><option>KRR</option><option>RBF</option></select></label>
+<label>独立仿真流量 / L/s<input id="flowRate" value="6.16069352" type="number"></label>
+<p id="bindings"></p><label><input type="checkbox" checked id="comparison">相似演示附加 12 个实算点对照</label><label><input type="checkbox" id="auto">故障先查工具，单次调用 Qwen</label>
+</div><div class="card panel"><h2>任务明细</h2><div id="events">点击任务查看输入、回执与日志。</div></div></div></div></section>
+<section class="pane" id="data" hidden><div class="card panel"><div class="row"><h2>模型库</h2><span>验证 · H / η / U* 排序一致率</span></div><p>固定工况模型采用 210 rpm、6.160694 L/s，ρ = 10650 kg/m³，μ = 0.0016 Pa·s。工况模型按叶型和插值范围列出。排序一致率越高，模型对设计差异的判断越准。优化时提高 η、降低 U*，扬程满足下限。</p><div id="models"></div></div><div class="card panel"><h2>训练数据库</h2><div id="datasets"></div></div></section>
+<section class="pane" id="chat" hidden><div class="columns"><div class="card panel"><div class="row"><h2>监督对话</h2><span class="tag" id="qBadge">本机 · 按需加载</span></div>
+<div id="qSettings"><div class="qSelect">
+<label>监督模型<select id="qModel"></select></label>
+<label>计算设备<select id="qDevice"></select></label>
+<label>运行模式<select id="qMode"></select></label></div>
+<div id="qInfo"></div><div id="qDownload"><progress max="100" value="0"></progress><span></span></div>
+<div id="qApplied" role="status"></div>
+<div id="qReceipt"></div></div><textarea id="task" placeholder="例如：完整演示叶片训练、部署、型线优化、工况训练和水力分析" rows="4"></textarea><div class="row"><button id="chatOnly">仅对话</button><button id="assistant">按编排执行</button><button id="command" class="primary">由 Qwen 选流程并执行</button></div><p>“按编排执行”沿用工作流页的模块顺序。“由 Qwen 选流程并执行”根据指令选择工作流。发送“从当前断点继续训练”可续算训练监控页的暂停任务。断点续训沿用原模型、种子和训练计划。</p><h3>运行记录</h3><div id="messages"></div></div>
+<div><div class="card panel"><h2>流场代理模型</h2><select id="chatModel"></select><button id="use" class="wide">带入流场与设计</button></div><div class="card panel"><h2>持久记忆</h2><p id="memory"></p><textarea id="memo" rows="3" placeholder="查询知识库或记录一条设计要求"></textarea><div class="row"><button id="search">检索</button><button id="remember">保存记录</button></div><div id="notes"></div></div></div></div></section></main><div id="toast" hidden></div><script type="module" src="/studio.js"></script></body></html>
