@@ -1,5 +1,7 @@
 # PumpHarness v1.0.0
 
+[English](README.en.md) · 中文
+
 [中文操作说明](program/README.md) · [数据清单](data/README.md) · [许可条款](../LICENSE)
 
 PumpHarness 将铅冷快堆主泵叶片设计中的参数化建模、CFD、代理模型与多目标优化组织为可重复执行的工作流。工作台负责输入与审核，执行器按依赖关系调用数值程序，监视器读取任务记录。可选的本地 Qwen 在预定义流程中选择步骤。预测由代理模型直接前向计算。

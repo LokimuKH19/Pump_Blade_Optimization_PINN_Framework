@@ -1,5 +1,7 @@
 # 25 个叶型的 CFD 场
 
+[English](README.en.md) · 中文
+
 [Release 附件](https://github.com/LokimuKH19/Pump_Blade_Optimization_PINN_Framework/releases/tag/pump-harness-v1.0.0) 共 25 个独立 ZIP，合计 977,104,073 字节。每包包括同一叶型的参数、绝对速度与压力场、工况、原生水力性能、壁面几何与力、壁面积分核验记录。原始 CSV 和 NPZ 保持逐字节一致。JSON 中的本机绝对路径已去除，路径所指的求解器重启文件保留在原工作站。
 
 在 program 目录执行下列命令。第一条用于开发集，第二条只下载指定算例，第三条包括保留测试集，第四条从本地 ZIP 文件夹导入。

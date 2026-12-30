@@ -1,5 +1,7 @@
 # 主泵设计工作台与监视器
 
+[English](README.en.md) · 中文
+
 [下载含模型的 Windows 完整包](https://github.com/LokimuKH19/Pump_Blade_Optimization_PINN_Framework/releases/download/pump-harness-v1.0.0/PumpHarness-v1.0.0-Windows.zip)。Git 源码版在首次自检或启动时自动下载该包，校验后只提取推理权重。离线使用可将同名 ZIP 放在 program 目录再运行自检。
 
 ## 首次使用

@@ -10,6 +10,9 @@ PROGRAM = ROOT / "PumpHarness" / "program"
 
 
 def main():
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=["demo", "check", "studio", "monitor", "data", "geometry"])
     parser.add_argument("--input", type=Path, help="blade_params.json for geometry validation")

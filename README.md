@@ -30,7 +30,7 @@ The original module folders document earlier experiments. The root CLI resolves 
 
 ## PumpHarness v1.0.0
 
-[中文操作说明](PumpHarness/program/README.md) · [Workflow and results](PumpHarness/) · [CFD dataset](PumpHarness/data/) · [Release downloads](https://github.com/LokimuKH19/Pump_Blade_Optimization_PINN_Framework/releases/tag/pump-harness-v1.0.0)
+[English operating guide](PumpHarness/program/README.en.md) · [中文操作说明](PumpHarness/program/README.md) · [Workflow and results](PumpHarness/) · [CFD dataset](PumpHarness/data/README.en.md) · [Release downloads](https://github.com/LokimuKH19/Pump_Blade_Optimization_PINN_Framework/releases/tag/pump-harness-v1.0.0)
 
 Start in **[PumpHarness/program](PumpHarness/program/)** for the integrated Windows workflow. Run `setup.cmd` with Python 3.11 installed, then open `主泵设计工作台.cmd` and `主泵监视器.cmd`. The CPU example includes blade geometry, reduced fields, a trained HFB-CFNO model, NSGA-II optimization and PDF reporting. Full Fluent fields are separate downloads. Qwen is optional.
 
