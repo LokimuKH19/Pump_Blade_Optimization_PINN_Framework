@@ -1,5 +1,21 @@
 # Surrogate Modeling for the Flow Field in Axial Turbo Machineries
 
+## Fixed-duty blade surrogates · December 2026
+
+Start with `python pump.py demo` at the repository root using the [integrated dependencies](../requirements.txt). This CPU example uses reduced data. The [production operator definitions](../PumpHarness/program/SurrogateModels/NeuralOperators.py), [training evaluator](../PumpHarness/program/SurrogateModels/campaigns/nureth22_25blades_20261028/train_evaluate.py) and [deployment code](../PumpHarness/program/SurrogateModels/SurrogateDeployment.py) are kept together so the model and its preprocessing use the same conventions.
+
+### What the validation measures
+
+The fixed operating point is 210 rpm and 6.16069 L/s. Cylinder-grid predictions contain radial, circumferential and axial velocity plus pressure. For head and efficiency the reference is the full-annulus Fluent report. For characteristic speed the reference uses the same sampling grid and near-wall definition as the prediction. The drive torque includes pressure and viscous contributions on blades and rotating hub. Its sign is opposite to the torque on the solid. Shaft power uses the signed angular velocity. [Wall integral and checks](../PumpHarness/program/SurrogateModels/FluentWallTorque.py).
+
+TR01–16 train the model, TR17–20 supply six validation pairs, and TE01–05 are reserved for frozen evaluation. The [retained HFB-CFNO](../PumpHarness/README.md) ordered 6/6 pairs correctly for head, 5/6 for efficiency and 6/6 for characteristic speed. The respective MAPEs were 2.78%, 3.15% and 5.25%. A single inverted efficiency pair therefore changes the agreement rate by 16.7 percentage points. Near zeros, the [field metrics](../PumpHarness/program/SurrogateModels/SurrogateFieldMetrics.py) use a reference amplitude percentile to normalize errors.
+
+### Allocating capacity to short length scales
+
+The December experiment keeps a low-frequency backbone and a narrow additional band. Branch A applies dilated depthwise filters to local fluctuations. Branch B shares a channel mapping across the fine residual and a difference of box means. AB combines both. See the [spectral derivation](https://github.com/LokimuKH19/SymPhONIC/blob/main/SIMPLE_P_Surrogate/Readme.md#explanations) and [trial configurations](../PumpHarness/program/SurrogateModels/campaigns/nureth22_25blades_20261028/training/rcm_local_ab25_20261211/plan.json).
+
+The 30 December 2026 snapshot records 6 completed trials of 25 planned (10 A, 10 B, 5 AB). The current A trial was paused at epoch 1,023 of 1,500. The retained HFB model predates this experiment. The snapshot reports progress only. The legacy examples below use their own inputs and training protocols.
+
 This filefolder facilitates an end-to-end mapping from the blade geometric definition (and operating conditions) to the flow field in the blade area directly.
 
 ## Contents

@@ -1,5 +1,31 @@
 # LFR Main Pump Ternary Impeller Structure Optimization 🚀💧
 
+## Run the integrated workflow from this checkout
+
+Use Windows x64 with Python 3.11 and a writable checkout. Run these commands at the repository root. The two CPU examples run with the installed dependencies and the tracked sample data, including on an offline machine.
+
+```powershell
+py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe pump.py geometry
+.\.venv\Scripts\python.exe pump.py demo
+```
+
+The geometry command checks the TR01 sections and samples the blade surfaces. The demonstration fits a CPU surrogate on reduced Fluent fields, runs one NSGA-II generation, builds a similarity curve and writes a PDF below `PumpHarness/program/work/runs`. It uses a separate job database. The PDF reports the design and the provenance of the comparison curves.
+
+Use the same interpreter with `pump.py check`, `pump.py studio` and `pump.py monitor` for neural inference and the two web services. The first check or launch restores the HFB checkpoint from the verified Windows release. For an offline installation, place the downloaded release ZIP next to [bootstrap.py](PumpHarness/program/bootstrap.py). The [complete Windows ZIP](https://github.com/LokimuKH19/Pump_Blade_Optimization_PINN_Framework/releases/download/pump-harness-v1.0.0/PumpHarness-v1.0.0-Windows.zip) already includes the checkpoint. Qwen is optional and downloaded separately.
+
+## Research progression · October–December 2026
+
+| Engineering question | Experiment and implementation |
+|---|---|
+| Can one geometry definition serve modelling and prediction? | [Five span stations](BladeOptimizerLFR/Readme.md) feed the CAD surface, legality checks and field inputs. TR17 supplied the mesh study. |
+| Does an operator preserve differences between designs? | [25 independent geometries](PumpHarness/data/) at 210 rpm. Select on 16/4, keep five convex-hull interpolation cases separate. Compare head, whole-rotor efficiency and characteristic speed rankings before MAPE. |
+| Where should high-frequency parameters go? | [Single-case tests](SurrogateModels/500EpochConvergenceTests/README.md) motivated a [multiscale local-branch experiment](SurrogateModels/Readme.md). The ongoing experiment retains the low-frequency backbone and compares dilated filters with differences of local averages. |
+| How does a prediction lead to a design? | [NSGA-II](PumpHarness/program/SurrogateModels/PumpStudio/models.py) maximizes efficiency and minimizes characteristic speed under a head constraint. The [workbench](PumpHarness/program/README.md) records selections, approval and numerical output. |
+
+The original module folders document earlier experiments. The root CLI resolves all integrated imports from the versioned source under `PumpHarness/program`, so older modules of the same name cannot silently replace the current operators.
+
 > For Academic/Educational purpose only. Commercial use is NOT ALLOWED.
 
 ## PumpHarness v1.0.0

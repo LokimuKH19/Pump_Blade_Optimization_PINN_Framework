@@ -1,5 +1,13 @@
 # Parametric Impeller Summoner 🏭
 
+## From a blade section to a CFD case · 2026 research update
+
+Run `python pump.py geometry` from the repository root after installing the [root requirements](../requirements.txt). To inspect a modified blade, supply `--input path/to/blade_params.json`. Start from [TR01](../PumpHarness/program/sample/geometry/TR01/blade_params.json). Keep the units in metres for this interface.
+
+The fixed-envelope family uses five span stations. Each station carries seven variables, the camber and thickness amplitudes, two internal camber controls and three internal thickness ordinates. A valid set of knot values alone does not establish positive thickness between knots. The [geometry checks](../PumpHarness/program/SurrogateModels/PumpStudio/geometry_rules.py) bound interpolated patches, and the [preview](../PumpHarness/program/SurrogateModels/PumpStudio/cad_preview.py) samples the same section functions used by BladeGeneratorCAD. The preview checks section geometry. The CAD stage separately checks the solid and neighbouring blades.
+
+The TR17 [mesh study](../PumpHarness/program/SurrogateModels/campaigns/nureth22_25blades_20261028/mesh_independence/TR17/summary.json) selected a 475,163-cell reference. Across designs the mesher transfers the size policy, so the cell count varies. For a new shape, run the workbench CAD, mesh, Fluent and postprocessing steps in sequence. [Runtime setup](../PumpHarness/program/README.md) lists the separate CAD environment and Fluent requirements. The archived scripts below remain available for their original geometry convention.
+
 > Preprocess of the Symmetric-based Physics Oriented Neural Integral Computation [SymPhONIC](https://github.com/LokimuKH19/SymPhONIC), which is a novel PINN framework dedicated to analyzing impellers
 
 ## Contents

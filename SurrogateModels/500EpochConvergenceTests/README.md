@@ -1,5 +1,9 @@
 ### 500-Epoch Comparison Summary
 
+#### How to compare these runs with the later blade study
+
+The five runs below isolate changes to the operator on a single geometry. The [25-blade study](../Readme.md) asks whether a trained model ranks unseen designs consistently. The two experiments differ in viscosity, training horizon and sampling unit. The single-case loss curves therefore inform the branch design, while the six held-out development pairs measure ranking. The later A/B/AB experiment tests whether local multiscale filters can recover small structures with a narrower learned spectral band. [Derivation and scope of the Fourier argument](https://github.com/LokimuKH19/SymPhONIC/blob/main/SIMPLE_P_Surrogate/Readme.md#explanations).
+
 This section summarizes five 500-epoch mixed-training experiments under the same single-case setting. All experiments use a grid resolution of $n=64$, data loss weight $1.0$, physics loss weight $0.1$, and the finite-volume Rhie-Chow physics loss with second-order upwind convection.
 
 This result is generated at `rho=10650, mu=0.006` for comparison only. (In formal cases we used `mu=0.0016`)

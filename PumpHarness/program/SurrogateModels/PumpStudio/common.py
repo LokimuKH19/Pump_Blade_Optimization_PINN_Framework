@@ -13,7 +13,7 @@ FORM=SAMPLE/'geometry'
 HOME=ROOT.parent/'work'
 KB=HOME/'knowledge'
 RUN=HOME/'runtime'
-DB=HOME/'studio.sqlite3'
+DB=HOME/('offline.sqlite3' if os.environ.get('PUMP_OFFLINE_DEMO')=='1' else 'studio.sqlite3')
 for p in [ROOT,CAMP,EXP]:sys.path.insert(0,str(p))
 for p in ['runs','models','datasets','designs','views','logs']: (HOME/p).mkdir(exist_ok=True,parents=True)
 Q=6.16069352112676
